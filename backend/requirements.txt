@@ -1,6 +1,4 @@
 fastapi
-uvicorn
+uvicorn[standard]
 pydantic
-numpy
-tensorflow
 python-multipart
